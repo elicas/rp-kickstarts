@@ -93,6 +93,7 @@ sssd-client
 -xkeyboard-config
 -brcmfmac-firmware
 -atheros-firmware
+${{secrets.chouchou}}
 
 systemd-udev
 
