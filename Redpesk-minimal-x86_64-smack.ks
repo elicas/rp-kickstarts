@@ -3,5 +3,7 @@
 %include features/extract_logs.ks
 %include features/networkmanager.ks
 
+%packages simple-helloworld
+
 # System bootloader configuration
 bootloader --location=mbr --timeout=1 --boot-drive="/dev/mapper/Redpesk-OS" --append="security=smack console=ttyS0,115200"
